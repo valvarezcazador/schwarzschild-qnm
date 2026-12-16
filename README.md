@@ -197,8 +197,7 @@ uv run pytest   # comparison with published values
 
 ## 7. Limitations and status
 
-- The continued fraction has no Nollert tail correction, so it is not suited
-  to highly damped overtones.
+- The continued fraction is truncated at a finite depth, so it is not suited to highly damped overtones.
 - The root search needs an initial guess close to the wanted mode.
 - Only Schwarzschild; no rotating (Kerr) background.
 
