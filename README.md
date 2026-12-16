@@ -204,7 +204,7 @@ uv run pytest   # comparison with published values
 Quasinormal modes are implemented. The next step planned is the scalar
 self-force on a circular orbit.
 
-AI assistants were used to help write and refactor the code and documentation. The results are checked against published values.
+AI assistants were used to help write and refactor the code and documentation. The numerical frequencies and the Regge-Wheeler potential were checked by the author against Kokkotas and Schmidt (1999) and Berti et al. (2009).
 
 ## References
 
