@@ -214,5 +214,8 @@ Developed with the help of AI assistants.
 3. E. W. Leaver, *Proc. R. Soc. Lond. A* **402**, 285 (1985).
 4. K. Martel and E. Poisson, *Phys. Rev. D* **71**, 104003 (2005).
 5. E. Berti, V. Cardoso and A. O. Starinets, *Class. Quantum Grav.* **26**,
-   163001 (2009), [arXiv:0905.2975](https://arxiv.org/abs/0905.2975).6. K. D. Kokkotas and B. G. Schmidt, *Living Rev. Relativ.* **2**, 2 (1999),
+   163001 (2009), [arXiv:0905.2975](https://arxiv.org/abs/0905.2975).
+6. K. D. Kokkotas and B. G. Schmidt, *Living Rev. Relativ.* **2**, 2 (1999),
    [arXiv:gr-qc/9909058](https://arxiv.org/abs/gr-qc/9909058).
+7. E. W. Leaver, *Phys. Rev. D* **34**, 384 (1986),
+   [doi:10.1103/PhysRevD.34.384](https://doi.org/10.1103/PhysRevD.34.384).
