@@ -205,7 +205,7 @@ uv run pytest   # comparison with published values
 Quasinormal modes are implemented. The next step planned is the scalar
 self-force on a circular orbit.
 
-Developed with the help of AI assistants.
+AI assistants were used to help write and refactor the code and documentation. The results are checked against published values.
 
 ## References
 
